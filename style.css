@@ -1,0 +1,27 @@
+@import url('https://fonts.cdnfonts.com/css/first-school');
+@import url('https://fonts.cdnfonts.com/css/thoughts');
+h1{
+    color:#FFA500 ;
+    font-family: 'Thoughts', sans-serif;
+    
+}
+
+.texto{
+    text-align: center;
+}
+
+h2{
+ font-family: 'First School', sans-serif;
+color: #FFFF;                         
+}
+
+h3{
+  font-family: 'First School', sans-serif;
+color: #FFFF;
+}
+
+body{
+    font-size: x-large;
+    background-color: black;
+    margin: 0;
+}
