@@ -8,5 +8,5 @@ A **origem do Halloween** é uma mistura de tradições celtas e cristãs. Ele s
 
 O objetivo do Halloween, que hoje é uma **festa de fantasia e diversão**, tem origens duplas: o festival celta de Samhain, que celebrava o fim do verão e acreditava na presença de espíritos dos mortos, e a adaptação cristã que o transformou na véspera do Dia de Todos os Santos 
 
-**Festival celta de Samhain:** Marcava o fim da colheita e o início do ano novo celta, coincidindo com o início do inverno e a "escuridão". Acreditava-se que a barreira entre os mundos dos vivos e dos mortos se tornava tênue, permitindo que os espíritos retornassem à Terra. 
-**Adaptação cristã:** A Igreja Católica, para apagar os vínculos pagãos, promoveu o Dia de Todos os Santos em 1º de novembro. A noite anterior, 31 de outubro, ficou conhecida como "All Hallows' Eve" (Véspera de Todos os Santos), originando o nome Halloween. 
+- **Festival celta de Samhain:** Marcava o fim da colheita e o início do ano novo celta, coincidindo com o início do inverno e a "escuridão". Acreditava-se que a barreira entre os mundos dos vivos e dos mortos se tornava tênue, permitindo que os espíritos retornassem à Terra. 
+- **Adaptação cristã:** A Igreja Católica, para apagar os vínculos pagãos, promoveu o Dia de Todos os Santos em 1º de novembro. A noite anterior, 31 de outubro, ficou conhecida como "All Hallows' Eve" (Véspera de Todos os Santos), originando o nome Halloween. 
